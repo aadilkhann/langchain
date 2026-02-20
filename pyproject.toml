@@ -9,5 +9,6 @@ dependencies = [
     "langchain>=1.2.8",
     "langchain-community>=0.4.1",
     "langchain-google-genai>=4.2.0",
+    "langchain-google-vertexai>=3.2.2",
     "python-dotenv>=1.2.1",
 ]
