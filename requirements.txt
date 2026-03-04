@@ -3,3 +3,7 @@ langchain_community
 langchain-google-genai
 python-dotenv
 langchain-google-genai
+langchain_huggingface
+transformers
+pytorch
+torch
